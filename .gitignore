@@ -23,3 +23,7 @@ node_modules/
 test-results/
 playwright-report/
 .lighthouseci/
+
+# local Claude outputs
+Claude outputs/
+Claude outputs/
